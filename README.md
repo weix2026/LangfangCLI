@@ -1,6 +1,6 @@
 # langfang
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 
 Rust-native high-concurrency runtime for the langfang strong/weak model pipeline.
 This is an independent Rust implementation.
